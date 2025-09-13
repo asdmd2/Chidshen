@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shen Zihang - Resume</title>
+    <!-- 引入Bootstrap框架实现响应式设计与美观样式 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* 自定义样式：优化排版与间距 */
+        body {
+            font-family: 'Arial', 'Helvetica', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            padding: 20px 0;
+        }
+        .resume-container {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.05);
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+        .resume-header {
+            border-bottom: 2px solid #0d6efd;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        .resume-section {
+            margin-bottom: 30px;
+        }
+        .section-title {
+            color: #0d6efd;
+            border-left: 4px solid #0d6efd;
+            padding-left: 15px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        .project-item, .award-item {
+            margin-bottom: 20px;
+            padding-left: 10px;
+            border-left: 2px dashed #ccc;
+        }
+        .contact-info {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+        .contact-info li {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        .contact-info li i {
+            margin-right: 10px;
+            color: #0d6efd;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="resume-container">
+            <!-- 头部：姓名与基本信息 -->
+            <div class="resume-header">
+                <h1 class="display-5 fw-bold">Shen Zihang</h1>
+                <ul class="contact-info row justify-content-center gap-3 gap-md-5">
+                    <li class="col-auto"><i class="bi bi-calendar"></i> Date of Birth: December 2004</li>
+                    <li class="col-auto"><i class="bi bi-flag"></i> Native Place: Suqian, Jiangsu</li>
+                    <li class="col-auto"><i class="bi bi-envelope"></i> Email: <a href="mailto:3520573650@qq.com">3520573650@qq.com</a></li>
+                    <li class="col-auto"><i class="bi bi-phone"></i> Phone: <a href="tel:13505155136">13505155136</a></li>
+                    <li class="col-auto"><i class="bi bi-star"></i> Political Status: Member of the Communist Youth League of China</li>
+                </ul>
+            </div>
+
+            <!-- 教育背景 -->
+            <div class="resume-section">
+                <h2 class="section-title h4">Educational Background</h2>
+                <div class="card border-0">
+                    <div class="card-body">
+                        <h5 class="card-title fw-semibold">Nanjing University of Posts and Telecommunications (Double First-Class University)</h5>
+                        <h6 class="card-subtitle text-muted mb-2">Bachelor of Engineering in Communication Engineering | Sep. 2022 - Present</h6>
+                        <p class="card-text">
+                            Major GPA: 4.02/5.0 | Major Ranking: 8/115<br>
+                            <strong>Core Courses:</strong> Communication System Design, Microprocessors, Software Design, Information Theory, Electromagnetic Field Theory, Digital Circuits and Logic Design, Analog Circuits, Digital Signal Processing, Signals and Systems, Probability and Statistics for Electrical and Computer Engineering.
+                        </p>
+                        <p class="card-text"><strong>Professional Certificates:</strong> CET-4, CET-6, National Computer Rank Examination (Level 2)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 专业技能 -->
+            <div class="resume-section">
+                <h2 class="section-title h4">Technical Skills</h2>
+                <div class="card border-0">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h6 class="fw-semibold">Programming Languages</h6>
+                                <p>C/C++, Python</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fw-semibold">Development Tools</h6>
+                                <p>CCS Theia, VS Code, PyCharm</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fw-semibold">Simulation Tools</h6>
+                                <p>MATLAB, Multism</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 科研项目与竞赛经历 -->
+            <div class="resume-section">
+                <h2 class="section-title h4">Research Projects & Competition Experience</h2>
+                
+                <!-- 项目1：脑控轮椅设计 -->
+                <div class="project-item">
+                    <h5 class="fw-semibold">Design of Brain-Controlled Wheelchair Based on Brain-Computer Interaction Neural Feedback</h5>
+                    <h6 class="text-muted">Mar. 2024 - Present</h6>
+                    <p><strong>Project Content:</strong> This project constructs a human-machine control link centered on multimodal EEG, integrating Motor Imagery (MI), blink dual-threshold emergency stop, and attention-based speed grading. Real-time decoding is implemented on Jetson Nano, and PWM signals are output via STM32 to drive a dual H-bridge for closed-loop control. My responsibilities included EEG signal processing and feature extraction, blink signal threshold identification and adaptive calibration, as well as the implementation and joint debugging of data/control interfaces between Jetson -> STM32 -> H-bridge, completing key algorithms and engineering implementation from signal acquisition, online filtering to safety emergency stop interlocking.</p>
+                    <p><strong>Project Achievements:</strong> Average MI classification accuracy ≈ 80%, maximum attention grading accuracy 94.1%, median path following deviation < 0.25m, average command accuracy ≈ 95%. Successfully developed a prototype system for brain-computer interaction-based wheelchair control, realizing the complete process from extracting key features from human brain signals to MCU-driven control. A patent has been applied for and published with the publication number CN120203949A.</p>
+                </div>
+
+                <!-- 竞赛1：全国大学生电子设计竞赛 -->
+                <div class="project-item">
+                    <h5 class="fw-semibold">National Undergraduate Electronic Design Competition</h5>
+                    <h6 class="text-muted">Oct. 2023 - Aug. 2025</h6>
+                    <p><strong>Competition Content:</strong> Designed an "Automatic Tracking Car + 2D PTZ Laser Aiming" system. The car used TIMSPM0 to realize gray scale/IMU/encoder fusion and closed-loop PID tracking; the PTZ adopted PID + fine-tuning to drive a blue-violet laser for rapid target hitting; the entire system had independent power supply and indication, with a state machine covering start/stop, emergency stop, and safety interlocking. I was responsible for the visual algorithm part, using OpenCV technology to cooperate with the PTZ for real-time target center locking, and affine correction algorithm to ensure accuracy and stability.</p>
+                    <p><strong>Competition Result:</strong> Won the <strong>National Second Prize</strong> in the 2025 National Undergraduate Electronic Design Competition.</p>
+                </div>
+
+                <!-- 竞赛2：美国大学生数学建模大赛 -->
+                <div class="project-item">
+                    <h5 class="fw-semibold">U.S. International Mathematical Modeling Competition (MCM/ICM)</h5>
+                    <h6 class="text-muted">Jan. 2024</h6>
+                    <p><strong>Competition Content:</strong> Addressed the problems of weak autonomy of submersibles in the Eastern Mediterranean and complex marine environment, focusing on positioning and search-rescue optimization. First, combined Archimedes' principle, fluid mechanics, and regional meteorological data to build a trajectory model and analyze the impact of seawater density on the trajectory. Second, classified search-rescue equipment and proposed two types of schemes (cost-oriented and practical-oriented) using fuzzy comprehensive evaluation. Furthermore, determined the optimal deployment points of equipment based on trajectories and constructed a "search-rescue probability - time - cumulative result" correlation model. Meanwhile, simulated and selected wave paths as the optimal deployment method for multiple submersibles, and optimized the path using Monte Carlo method and Dijkstra's algorithm with reference to Norwegian cases. Finally, output deployment and safety recommendations, and the results can be extended to other complex marine areas. My responsibilities included: establishing the submersible physical model and parameter identification, converting mathematical formulas into programmable code, predicting the submersible's diving trajectory, conducting simulation analysis using Monte Carlo method and Dijkstra's algorithm, simultaneously realizing uncertainty quantification, and evaluating and visualizing search strategies.</p>
+                    <p><strong>Competition Result:</strong> Won the <strong>M Award</strong> in the 2024 U.S. International Mathematical Modeling Competition.</p>
+                </div>
+            </div>
+
+            <!-- 荣誉证书 -->
+            <div class="resume-section">
+                <h2 class="section-title h4">Honors & Certificates</h2>
+                <div class="card border-0">
+                    <div class="card-body">
+                        <ul class="list-unstyled">
+                            <li class="award-item">National Second Prize in the National Undergraduate Electronic Design Competition</li>
+                            <li class="award-item">National Silver Award in the China International College Students' Innovation and Entrepreneurship Competition (2024)</li>
+                            <li class="award-item">First Prize in the Jiangsu Provincial Engineering Practice and Innovation Ability Competition</li>
+                            <li class="award-item">Third Prize in the Southeast China Division of the National Undergraduate Optoelectronic Design Competition</li>
+                            <li class="award-item">M Award in the 2024 U.S. International Mathematical Modeling Competition</li>
+                            <li class="award-item">"Merit Student" honorary title</li>
+                            <li class="award-item">First-class and Second-class University Scholarships</li>
+                            <li class="award-item">Silver Award in the University-level "Innovation Cup" Competition</li>
+                            <li class="award-item">Bronze Award in the University-level "Challenge Cup" Competition</li>
+                            <li class="award-item">"Excellence Award for Social Work"</li>
+                            <li class="award-item">"Outstanding Student Club Leader"</li>
+                            <li class="award-item">"Outstanding Volunteer" in the Jiangsu Provincial Science Camp</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 引入Bootstrap图标与JS（用于响应式交互） -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</body>
+</html>
